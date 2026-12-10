@@ -1,0 +1,6 @@
+{
+  "name": "Alameda Private — Imóveis de Alto Padrão",
+  "description": "Curadoria imobiliária de alto padrão com filtros avançados de busca, tour virtual interativo e atendimento exclusivo via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
